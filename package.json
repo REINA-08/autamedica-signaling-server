@@ -1,0 +1,21 @@
+{
+  "name": "autamedica-signaling-server",
+  "version": "0.1.0",
+  "description": "WebRTC signaling server para videoconsultas - Autamedica Healthcare Platform",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "vitest",
+    "cf:typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20241024.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vitest": "^1.0.0",
+    "wrangler": "^4.38.0"
+  }
+}

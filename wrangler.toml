@@ -1,0 +1,22 @@
+name = "autamedica-signaling-server"
+main = "src/index.ts"
+compatibility_date = "2025-09-27"
+compatibility_flags = ["nodejs_compat"]
+
+[durable_objects]
+bindings = [
+  { name = "SIGNALING_ROOM", class_name = "SignalingRoom" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["SignalingRoom"]
+
+[vars]
+NODE_ENV = "production"
+
+# CORS headers para permitir conexiones desde las apps
+[[rules]]
+type = "Rule"
+matches = ["*"]
+headers = { "Access-Control-Allow-Origin" = "*" }
