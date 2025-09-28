@@ -14,9 +14,3 @@ new_classes = ["SignalingRoom"]
 
 [vars]
 NODE_ENV = "production"
-
-# CORS headers para permitir conexiones desde las apps
-[[rules]]
-type = "Rule"
-matches = ["*"]
-headers = { "Access-Control-Allow-Origin" = "*" }
